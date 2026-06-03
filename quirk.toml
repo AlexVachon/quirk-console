@@ -1,0 +1,8 @@
+name          = "console"
+version       = "1.0.0"
+license       = "MIT"
+description   = "Interactive console output and input — the canonical way to write to and read from the terminal in Quirk. Output: `console.log(...args)` — write to stdout, args joined by space + newline `console."
+repository    = "github.com/AlexVachon/quirk-console"
+quirk-version = ">=1.4.0"
+
+[deps]
